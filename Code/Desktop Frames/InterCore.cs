@@ -530,13 +530,15 @@ namespace Desktop_Frames
                 _registryMonitor.Tick += CheckRegistryTrigger;
                 _registryMonitor.Start();
 
-                DateTime today = DateTime.Today;
-                switch (SelectSeason(today, System.IO.Path.Combine(AppContext.BaseDirectory, "egg.txt")))
-                {
-                    case "H": SeasonalFrameScene.Enable(FrameSeason.Halloween, today); break;
-                    case "W": SeasonalFrameScene.Enable(FrameSeason.Winter, today); break;
-                    case "N": SeasonalFrameScene.Enable(FrameSeason.NewYear, today); break;
-                }
+                
+                // Remove all the Seasonal themes
+                //DateTime today = DateTime.Today;
+                //switch (SelectSeason(today, System.IO.Path.Combine(AppContext.BaseDirectory, "egg.txt")))
+                //{
+                //    case "H": SeasonalFrameScene.Enable(FrameSeason.Halloween, today); break;
+                //    case "W": SeasonalFrameScene.Enable(FrameSeason.Winter, today); break;
+                //    case "N": SeasonalFrameScene.Enable(FrameSeason.NewYear, today); break;
+                //}
 
             }
             catch (Exception ex)
